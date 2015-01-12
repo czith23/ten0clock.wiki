@@ -1,3 +1,3 @@
 Testing testing testing.
 
-[[Status Update]]
+[[Category:Status_Updates]]
