@@ -11,3 +11,13 @@ Status updates will be kept in a reverse chronological order. Ever new status up
 **Target:** < Design Doc / Application Backend / GUI / Environment / etc. >
 
 **Progress Description:** < Details about what you did >
+
+`# Template
+
+**Status Report – Hop-Scotch**
+
+**Date:** < MM/DD/YY >
+
+**Target:** < Design Doc / Application Backend / GUI / Environment / etc. >
+
+**Progress Description:** < Details about what you did >`
