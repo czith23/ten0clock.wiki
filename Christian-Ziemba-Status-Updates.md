@@ -1,8 +1,16 @@
 **Status Report – Hop-Scotch**
 
-**Date:** 1/12/15
+**Date:** 1/14/15
 
-**Group Member:** Christian Ziemba
+**Target:** Project Support
+
+**Progress Description:** Ported status updates to GitHub. Created separate update wikis for each group member. Reformatted template. Initialized issue tracking on GitHub. Created first bug issue.
+
+***
+
+**Status Report – Hop-Scotch**
+
+**Date:** 1/12/15
 
 **Target:** Project Support / Environment
 
