@@ -5,18 +5,15 @@
 **Target:** SRS Cycle 2
  
 **Progress Description:** 
-Definitions Table Update
-	Updated Volume
-	Added Atmosphere
+Definitions Table Update: Updated Volume and Added Atmosphere.
 Combined Functional Requirement 3.1.1.1.1 with 3.1.1.1.2
-Updated Browser Section 3.1.1, All Requirements Updated
-Updated Member section 3.1.2, All Requirements Updated
-	Updated Requirement 3.1.2.7.2
+Updated Browser Section 3.1.1: All Requirements Updated.
+Updated Member section 3.1.2: All Requirements Updated
 	Added Requirement 3.1.2.7.3
 	Added Requirement 3.1.2.3.2
 	Added Section 3.1.2.14 Atmoshpere
 	Added Section 3.1.2.15 Volume
-Updated Administrator Section 3.1.3, All Requirements updated
+Updated Administrator Section 3.1.3: All Requirements updated.
 
 ***
 
