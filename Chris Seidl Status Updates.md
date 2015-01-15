@@ -1,3 +1,7 @@
-### 1/15/2015
+Status Report – Hop-Scotch
 
-test
+Date: 1/15/15
+
+Target: Database Support Development
+
+Progress Description: Created RESTful web service in PHP to relay database requests (updates, reads, writes, etc.) from the Android application to the MySQL database hosted on Amazon EC2. 
