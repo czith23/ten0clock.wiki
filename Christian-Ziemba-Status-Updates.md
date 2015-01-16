@@ -4,9 +4,9 @@
  
 **Target:** SRS Cycle 2
  
-**Progress Description:** 
-Definitions Table Update:
-Group work.
+**Progress Description:**
+The group collaborated on document updates. 
+Definitions Table Update.
 Deleted 3.1.2.14.1
 Deleted 3.1.2.14.2
 Added 3.1.2.12.4
