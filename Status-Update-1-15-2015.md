@@ -1,7 +1,0 @@
-**Status Report – Hop-Scotch**
-
-**Date:** 1/15/15
-
-**Target:** SRS Cycle 2
-
-**Progress Description:** Definitions Table Update: Deleted 3.1.2.14.1 Deleted 3.1.2.14.2 Added 3.1.2.12.4 Updated 3.1.2.12.2 Deleted 3.1.2.12.4 Added New 3.1.2.12.4 Updated 3.1.2.3.1 Updated 3.1.2.3.2 Updated 3.1.2.3.3 Deleted 3.1.2.9.2 Deleted 3.1.2.9.3 Updated 3.1.2.9.2 Updated 3.1.2.9.3 Updated 3.1.2.10.1 Updated 3.1.2.10.2 Deleted 3.1.3.2.1 Updated Member Data 3.3.1 Added 3.3.3 Address Data
