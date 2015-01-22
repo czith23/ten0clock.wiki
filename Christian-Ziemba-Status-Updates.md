@@ -2,6 +2,18 @@
  
 **Date:** 1/15/15
  
+**Target:** SRS Cycle 2 - Sections 3.3.9 and 3.3.10
+ 
+**Progress Description:**
+
+Added two new tables describing the atmosphere levels and volume levels that will be selectable in the application. Assigned each level an integer priority level that will be used to determine which level is visible in the application later.
+
+***
+
+**Status Report – Hop-Scotch**
+ 
+**Date:** 1/15/15
+ 
 **Target:** SRS Cycle 2
  
 **Progress Description:**
