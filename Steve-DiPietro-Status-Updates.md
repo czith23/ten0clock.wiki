@@ -17,7 +17,14 @@ Updated 3.1.2.6.1
 Updated 3.1.2.13.2
 Updated 3.3 Data Requirements
 ***
+**Status Report – Hop-Scotch**
 
+**Date:** 1/19/15
+
+**Target:** Stakeholder
+
+**Progress Description:** Heard back from stake holder surrounding changes below. Refined requirements: 3.1.2.12.2  / 3.1.2.12.4 / 3.1.2.3.1 / 3.1.2.3.2 / 3.1.2.3.3 / 3.1.2.9.2 
+***
 **Status Report – Hop-Scotch**
  
 **Date:** 1/15/15
