@@ -26,7 +26,7 @@
 
 **Status Report – Hop-Scotch**
 
-**Date:** 1/15/15
+**Date:** 1/21/15
 
 **Target:** Web Service Development
 
