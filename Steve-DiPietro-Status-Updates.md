@@ -1,5 +1,25 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 1/14/15
+ 
+**Target:** SRS Cycle 2
+ 
+**Progress Description:**
+Updated Project Scope
+Updated Definitions Table: Friend, Poll, Volume, Atmosphere, Highest Priority
+Updated 2.1 Product Functions
+Updated 2.2 User Characteristics: 2.2.3 Administrators
+Added Requirement 3.1.3.2.2
+Updated 3.1.1.1.1
+Added 3.1.2.2.3
+Updated 3.1.2.4.2
+Updated 3.1.2.6.1
+Updated 3.1.2.13.2
+Updated 3.3 Data Requirements
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 1/15/15
  
 **Target:** SRS Cycle 2
