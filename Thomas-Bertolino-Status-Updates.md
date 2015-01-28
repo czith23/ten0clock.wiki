@@ -4,6 +4,14 @@
 
 **Target:** SDS Cycle 2
 
+**Progress Description:** Updated the following wireframes: Friends screen, Friend selected screen, Venue selected - calendar screen, Events screen, Chat Screen
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 1/27/15
+
+**Target:** SDS Cycle 2
+
 **Progress Description:** Went through document with comments from you and began to distribute work to members of group.
 ***
 **Status Report – Hop-Scotch**
