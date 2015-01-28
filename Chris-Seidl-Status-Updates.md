@@ -34,3 +34,18 @@
 
 
 
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 1/28/15
+
+**Target:** Web Service Development
+
+**Progress Description:** Added support for CRUD operations on users, events, friendships.
+
+
+
