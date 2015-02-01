@@ -1,3 +1,9 @@
+**Date:** 1/29/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Updated the following wireframes: Venue Search
+***
 **Status Report – Hop-Scotch**
 
 **Date:** 1/27/15
