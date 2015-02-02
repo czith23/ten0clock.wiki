@@ -1,5 +1,27 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 2/1/15
+ 
+**Target:** SDS - Definitions, acronyms, and abbreviations
+ 
+**Progress Description:**
+
+Started to describe some of the Android specific terms that are being used in the code entities. Added rows to the table in section in 1.3. 
+
+***
+
+**Date:** 1/29/15
+ 
+**Target:** SDS - Detailed Design
+ 
+**Progress Description:**
+
+Started adding parameters and return types to existing code entities. Changed description of TemplatePage to match how the design ended up being implemented (4.14). Modified 4.1.1, 4.2.1, 4.2.2, 4.2.3, 4.4.6, 4.4.7, 4.5.12, 4.14. Removed old 4.14.1, and 4.14.2. Added 4.14.1, 4.14.2, 4.14.3, 4.14.4, 4.14.5, 4.14.6.
+
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 1/20/15
  
 **Target:** SRS Cycle 2 - Sections 3.3.9 and 3.3.10
