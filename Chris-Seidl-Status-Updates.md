@@ -49,3 +49,17 @@
 
 
 
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 2/1/15
+
+**Target:** Java Development
+
+**Progress Description:** Created Java DAOs to support user-centric data flow between the app and webservice/database
