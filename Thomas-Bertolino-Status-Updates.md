@@ -1,5 +1,13 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 2/3/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Created the following wireframes: Polls, Event Search, Check in Screen
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 1/29/15
 
 **Target:** SDS Cycle 2
