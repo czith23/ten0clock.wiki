@@ -1,5 +1,13 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 2/10/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Created the following wireframes: Settings, Search Results - searching for a friend, Feedback showing friend request was sent
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 2/3/15
 
 **Target:** SDS Cycle 2
