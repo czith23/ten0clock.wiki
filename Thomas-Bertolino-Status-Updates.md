@@ -1,5 +1,13 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 2/11/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Took new screen shots of all updated and new wireframes and added them to document. Also updated descriptions of wireframes and added new descriptions.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 2/10/15
 
 **Target:** SDS Cycle 2
