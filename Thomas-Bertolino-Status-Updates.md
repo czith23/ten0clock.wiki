@@ -1,5 +1,13 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 2/14/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Looked over SDS and made some edits to tracebility matrix. Then submitted document.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 2/11/15
 
 **Target:** SDS Cycle 2
