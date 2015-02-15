@@ -87,3 +87,26 @@
 **Target:** SDS Round 2
 
 **Progress Description:** Added code entities for various data access objects created in Java
+
+
+
+
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 2/12/15
+
+**Target:** Java Development
+
+**Progress Description:** Created Java DAOs to support venue and event data flow between the app and webservice/database
