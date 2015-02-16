@@ -1,5 +1,21 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 2/14/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Edited and formatted the SDS. All sections were changed/updated.
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 2/11/15
+
+**Target:** SDS Cycle 2
+
+**Progress Description:** Added new wireframes to the SDS. Also updated descriptions of wireframes and added new descriptions in the SDS document.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 2/3/15
 
 **Target:** SDS Cycle 2
