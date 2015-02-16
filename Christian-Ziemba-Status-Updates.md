@@ -1,5 +1,37 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 2/12/15
+ 
+**Target:** SDS - Section 4: Code entities
+ 
+**Progress Description:**
+
+Removed old versions of 4.7.1-4.7.3, added 4.7.1-4.7.12
+
+Modified 4.8.1 to give more accurate layout design information
+
+Removed 4.9.1 - 4.9.3, added more accurate design information for 4.9.1-4.9.3
+
+Added 4.10.3, 4.10.4 regarding swipe gestures
+
+Updated all java code entities to conform to java standard type definitions.
+
+***
+
+**Status Report – Hop-Scotch**
+ 
+**Date:** 2/8/15
+ 
+**Target:** SDS - Section 2.1, 4
+
+**Progress Description:**
+
+Moved information into bulleted list as described in comments. Changed the organization of text around the image. Separated the services. Modified code entity 4.6.1. Removed 4.6.2 - 4.6.4. Added updated 4.6.2-4.6.6.
+
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 2/1/15
  
 **Target:** SDS - Definitions, acronyms, and abbreviations
