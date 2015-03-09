@@ -110,3 +110,20 @@
 **Target:** Java Development
 
 **Progress Description:** Created Java DAOs to support venue and event data flow between the app and webservice/database
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 3/8/15
+
+**Target:** Java Development
+
+**Progress Description:** Added DAOs and business logic to Github repository.
