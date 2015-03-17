@@ -1,5 +1,21 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 3/17/15
+
+**Target:** Peer Evaluation and Launch Report Cycle 3
+
+**Progress Description:** Submitted my peer evaluation and worked on launch report.
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 3/13/15
+
+**Target:** Presentation
+
+**Progress Description:** Made first draft of our presentation.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 2/14/15
 
 **Target:** SDS Cycle 2
