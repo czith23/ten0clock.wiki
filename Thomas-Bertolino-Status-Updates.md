@@ -1,5 +1,13 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 4/7/15
+
+**Target:** SRS Cycle 3
+
+**Progress Description:** Updated 3.1.2.12.5, Updated Definitions Section, Updated Section 2.2.3
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 3/17/15
 
 **Target:** Peer Evaluation and Launch Report Cycle 3
