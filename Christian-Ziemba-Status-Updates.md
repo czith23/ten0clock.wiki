@@ -1,5 +1,18 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 4/20/15
+ 
+**Target:** User Interface
+ 
+**Progress Description:**
+
+Commit: 966a077ac0ca37d873d6f2d8277dc1f21310223b
+
+Added two new layout pages.
+
+***
+**Status Report – Hop-Scotch**
+ 
 **Date:** 2/12/15
  
 **Target:** SDS - Section 4: Code entities
