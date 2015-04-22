@@ -1,7 +1,7 @@
 **Status Report – Hop-Scotch**
 
 **Date:** 4/22/15
-**Target:** SDS Cycle 2
+**Target:** SDS Cycle 3
 
 **Progress Description:** Edited and formatted the SDS. All sections were changed/updated.
 ***
@@ -9,7 +9,7 @@
 
 **Date:** 4/20/15
 
-**Target:** SDS Cycle 2
+**Target:** SDS Cycle 3
 
 **Progress Description:** Updated descriptions of wireframes and added new descriptions in the SDS document.
 ***
@@ -17,13 +17,13 @@
 
 **Date:** 4/19/15
 
-**Target:** SDS Cycle 2
+**Target:** SDS Cycle 3
 
 **Progress Description:** Edited the following wireframes: Check in Screen
 ***
 **Date:** 4/16/15
 
-**Target:** SDS Cycle 2
+**Target:** SDS Cycle 3
 
 **Progress Description:** Updated the following wireframes: Polls, Event Search
 ***
@@ -31,7 +31,7 @@
 
 **Date:** 4/14/15
 
-**Target:** SDS Cycle 2
+**Target:** SDS Cycle 3
 
 **Progress Description:** Updated the following wireframes: Venue selected - calendar screen, Events screen, Chat Screen
 ***
