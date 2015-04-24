@@ -1,5 +1,12 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 4/24/15
+**Target:** SDS Cycle 3
+
+**Progress Description:** Adjusted ER Diagram Section 3.2.1, Edited 4.31, 4.34, 4.35.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 4/22/15
 **Target:** SDS Cycle 3
 
