@@ -30,6 +30,8 @@
 
 **Progress Description:** Edited the following wireframes: Check in Screen
 ***
+**Status Report – Hop-Scotch**
+
 **Date:** 4/16/15
 
 **Target:** SDS Cycle 3
