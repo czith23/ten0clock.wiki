@@ -1,5 +1,40 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 4/29/15
+ 
+**Target:** Code, UI
+ 
+**Progress Description:**
+
++EventViewFragment.java
++fragment_create_poll.xml
++fragment_view_poll.xml
++fragment_detail_poll.xml
++fragment_view_event.xml
++fragment_detail_event.xml
+
+***
+
+**Status Report – Hop-Scotch**
+ 
+**Date:** 4/25/15
+ 
+**Target:** Code, UI
+ 
+**Progress Description:**
+
+Note. GitHub remote / local repositories in conflict. Working to resolve and commit.
+
+~PollCreateFragment.java
++PollDetailFragment.java
++PollViewFragment.java
+~EventCreateFragment.java
++EventDetailFragment.java
+
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 4/20/15
  
 **Target:** User Interface
@@ -11,6 +46,7 @@ Commit: 966a077ac0ca37d873d6f2d8277dc1f21310223b
 Added two new layout pages.
 
 ***
+
 **Status Report – Hop-Scotch**
  
 **Date:** 2/12/15
