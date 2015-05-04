@@ -7,10 +7,15 @@
 **Progress Description:**
 
 +EventViewFragment.java
+
 +fragment_create_poll.xml
+
 +fragment_view_poll.xml
+
 +fragment_detail_poll.xml
+
 +fragment_view_event.xml
+
 +fragment_detail_event.xml
 
 ***
@@ -26,9 +31,13 @@
 Note. GitHub remote / local repositories in conflict. Working to resolve and commit.
 
 ~PollCreateFragment.java
+
 +PollDetailFragment.java
+
 +PollViewFragment.java
+
 ~EventCreateFragment.java
+
 +EventDetailFragment.java
 
 ***
