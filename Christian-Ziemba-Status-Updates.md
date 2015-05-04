@@ -6,6 +6,8 @@
  
 **Progress Description:**
 
+Commit: 18ea8c01ec7437265630d2d8fa7e2c413b33ee3a
+
 +EventViewFragment.java
 
 +fragment_create_poll.xml
