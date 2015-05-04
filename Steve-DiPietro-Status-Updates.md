@@ -1,5 +1,12 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 5/3/15
+**Target:** Project Poster Cycle 3
+
+**Progress Description:** Created initial design for the Poster. Only visuals, no text.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 4/24/15
 **Target:** SDS Cycle 3
 
