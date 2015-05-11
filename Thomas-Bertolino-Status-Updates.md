@@ -3,6 +3,13 @@
 **Date:** 5/8/15
 **Target:** Final Presentation
 
+**Progress Description:** Add project inspiration slide
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 5/8/15
+**Target:** Final Presentation
+
 **Progress Description:** Created first draft of the final Presentation
 ***
 **Status Report – Hop-Scotch**
