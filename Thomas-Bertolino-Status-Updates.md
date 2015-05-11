@@ -1,5 +1,26 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 5/8/15
+**Target:** Final Presentation
+
+**Progress Description:** Created first draft of the final Presentation
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 5/8/15
+**Target:** Project Poster
+
+**Progress Description:** Added diagrams and text to poster. Just needs some small final edits now.
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 5/3/15
+**Target:** Project Poster
+
+**Progress Description:** Created initial design for the Poster. Only visuals, no text.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 4/24/15
 
 **Target:** SDS Cycle 3
