@@ -1,5 +1,23 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 5/04/15
+ 
+**Target:** Code, UI, Client side account objects
+ 
+**Progress Description:**
+
+Commit: 50fdcb04d91f1f100e0467247b5ead4de727f3c7
+
+
+Added client side support for Events, polls, venues, user accounts, and volume / atmosphere enumerations.
+
+On the UI side I developed further fragments, UI utils (swipe listeners), and layouts.
+
+See commit above for further details.
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 4/29/15
  
 **Target:** Code, UI
