@@ -209,3 +209,22 @@
 **Target:** Java Development
 
 **Progress Description:** Added IRC security and timeout functionality to Java code.
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 4/25/15
+
+**Target:** Java Development
+
+**Progress Description:** Added channel login and basic message sending/receiving functionality to Java code.
