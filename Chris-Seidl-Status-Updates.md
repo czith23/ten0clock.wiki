@@ -228,3 +228,24 @@
 **Target:** Java Development
 
 **Progress Description:** Added channel login and basic message sending/receiving functionality to Java code.
+
+
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 5/3/15
+
+**Target:** Server Development
+
+**Progress Description:** Fleshed out authentication layer on IRC server
