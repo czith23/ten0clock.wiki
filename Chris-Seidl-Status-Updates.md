@@ -127,3 +127,85 @@
 **Target:** Java Development
 
 **Progress Description:** Added DAOs and business logic to Github repository.
+
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 3/24/15
+
+**Target:** Chat Server Development
+
+**Progress Description:** Researched IRC Request for Comments to familiarize myself with the protocol.
+
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 3/28/15
+
+**Target:** Chat Server Development
+
+**Progress Description:** Established functioning IRC Server in Amazon EC2 box.
+
+
+
+
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 4/4/15
+
+**Target:** Java Development
+
+**Progress Description:** Added IRC Server Login functionality to backend Java code.
+
+
+
+
+
+***
+
+
+
+
+
+
+**Status Report – Hop-Scotch**
+
+**Date:** 4/12/15
+
+**Target:** Java Development
+
+**Progress Description:** Added IRC security and timeout functionality to Java code.
