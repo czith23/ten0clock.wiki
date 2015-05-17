@@ -1,5 +1,20 @@
 **Status Report – Hop-Scotch**
  
+**Date:** 5/08/15
+ 
+**Target:** UI Development
+ 
+**Progress Description:**
+
+Commit: b5139706ede7f783d0ca1598e655339b2ee3a360
+
+Added new fragment classes, a new list adapter.
+
+See commit above for further details.
+***
+
+**Status Report – Hop-Scotch**
+ 
 **Date:** 5/04/15
  
 **Target:** Code, UI, Client side account objects
