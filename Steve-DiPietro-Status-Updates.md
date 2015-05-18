@@ -1,5 +1,26 @@
 **Status Report – Hop-Scotch**
 
+**Date:** 5/8/15
+**Target:** Final Presentation
+
+**Progress Description:** Add project inspiration, features highlights slides
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 5/8/15
+**Target:** Final Presentation
+
+**Progress Description:** Created first draft of the final Presentation
+***
+**Status Report – Hop-Scotch**
+
+**Date:** 5/8/15
+**Target:** Project Poster
+
+**Progress Description:** Added diagrams and text to poster. Just needs some small final edits now.
+***
+**Status Report – Hop-Scotch**
+
 **Date:** 5/3/15
 **Target:** Project Poster Cycle 3
 
